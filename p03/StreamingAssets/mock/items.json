@@ -1,0 +1,6 @@
+[
+  { "item_id": "8801000000011", "station": "inbound",  "category": 3, "irregular": true,  "dims_cm": [12.0, 9.5, 9.0],  "weight_kg": 0.4, "fragile": true,  "cold": false, "confidence": 0.82 },
+  { "item_id": "8801000000028", "station": "inbound",  "category": 1, "irregular": false, "dims_cm": [30.0, 20.0, 8.0], "weight_kg": 1.1, "fragile": false, "cold": false, "confidence": 0.94 },
+  { "item_id": "8801000000035", "station": "inbound",  "category": 7, "irregular": true,  "dims_cm": [25.0, 6.0, 6.0],  "weight_kg": 0.3, "fragile": false, "cold": true,  "confidence": 0.55 },
+  { "item_id": "P-001",         "station": "outbound", "category": 0, "irregular": false, "dims_cm": [50.0, 40.0, 30.0],"weight_kg": 8.0, "fragile": false, "cold": false, "confidence": 0.91 }
+]
