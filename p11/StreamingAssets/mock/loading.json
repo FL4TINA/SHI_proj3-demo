@@ -1,0 +1,20 @@
+{
+  "container": "RC-01",
+  "camp": "camp-A",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "placements": [
+    { "order": 1,  "parcel": "P-001", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 0],   "rot_deg": 0, "weight_kg": 8.0, "fragile": false },
+    { "order": 2,  "parcel": "P-002", "dims_cm": [50, 40, 30], "pos_cm": [50, 0, 0],  "rot_deg": 0, "weight_kg": 7.5, "fragile": false },
+    { "order": 3,  "parcel": "P-003", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 40],  "rot_deg": 0, "weight_kg": 7.2, "fragile": false },
+    { "order": 4,  "parcel": "P-004", "dims_cm": [50, 40, 30], "pos_cm": [50, 0, 40], "rot_deg": 0, "weight_kg": 6.8, "fragile": false },
+    { "order": 5,  "parcel": "P-005", "dims_cm": [50, 40, 25], "pos_cm": [0, 30, 0],  "rot_deg": 0, "weight_kg": 4.0, "fragile": false },
+    { "order": 6,  "parcel": "P-006", "dims_cm": [50, 40, 25], "pos_cm": [50, 30, 0], "rot_deg": 0, "weight_kg": 3.6, "fragile": false },
+    { "order": 7,  "parcel": "P-007", "dims_cm": [50, 40, 25], "pos_cm": [0, 30, 40], "rot_deg": 0, "weight_kg": 3.5, "fragile": false },
+    { "order": 8,  "parcel": "P-008", "dims_cm": [50, 40, 25], "pos_cm": [50, 30, 40],"rot_deg": 0, "weight_kg": 3.1, "fragile": false },
+    { "order": 9,  "parcel": "P-009", "dims_cm": [50, 40, 20], "pos_cm": [0, 55, 0],  "rot_deg": 0, "weight_kg": 2.0, "fragile": false },
+    { "order": 10, "parcel": "P-010", "dims_cm": [50, 40, 20], "pos_cm": [0, 55, 40], "rot_deg": 0, "weight_kg": 1.8, "fragile": false },
+    { "order": 11, "parcel": "P-011", "dims_cm": [45, 35, 20], "pos_cm": [50, 55, 0], "rot_deg": 0, "weight_kg": 1.2, "fragile": true },
+    { "order": 12, "parcel": "P-012", "dims_cm": [45, 35, 20], "pos_cm": [50, 55, 40],"rot_deg": 0, "weight_kg": 0.9, "fragile": true }
+  ]
+}
