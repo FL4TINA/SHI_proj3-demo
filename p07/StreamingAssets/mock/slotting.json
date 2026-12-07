@@ -1,0 +1,5 @@
+[
+  { "item_id": "8801000000011", "shelf": "P-0217", "cell": "L3-C2", "cell_size_cm": [30, 40, 25], "zone": "ambient" },
+  { "item_id": "8801000000028", "shelf": "P-0105", "cell": "L1-C1", "cell_size_cm": [35, 15, 25], "zone": "ambient" },
+  { "item_id": "8801000000035", "shelf": "C-0031", "cell": "L2-C4", "cell_size_cm": [30, 10, 10], "zone": "cold" }
+]
