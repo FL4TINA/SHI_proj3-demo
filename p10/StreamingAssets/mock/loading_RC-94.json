@@ -1,0 +1,14 @@
+{
+  "container": "RC-94",
+  "camp": "camp-test",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P7 겹친 계획: P-601과 P-602가 x로 10 cm 겹침. 겹침 검사가 경고하고, 물리 엔진은 P-602를 약 10 cm 밀어낸다 → 계획과 실제가 달라짐 (그래서 FindOverlaps를 먼저 통과해야 함)",
+  "placements": [
+    { "order": 1, "parcel": "P-601", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 0],   "rot_deg": 0, "weight_kg": 5.0, "fragile": false },
+    { "order": 2, "parcel": "P-602", "dims_cm": [50, 40, 30], "pos_cm": [40, 0, 0],  "rot_deg": 0, "weight_kg": 5.0, "fragile": false },
+    { "order": 3, "parcel": "P-604", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 40],  "rot_deg": 0, "weight_kg": 5.0, "fragile": false },
+    { "order": 4, "parcel": "P-605", "dims_cm": [50, 40, 30], "pos_cm": [50, 0, 40], "rot_deg": 0, "weight_kg": 5.0, "fragile": false },
+    { "order": 5, "parcel": "P-603", "dims_cm": [50, 40, 20], "pos_cm": [20, 30, 0], "rot_deg": 0, "weight_kg": 2.0, "fragile": false }
+  ]
+}

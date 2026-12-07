@@ -1,0 +1,14 @@
+{
+  "container": "RC-95",
+  "camp": "camp-test",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P7 rot_deg 90 + 앞으로 삐져나옴. 90도 상자 4개는 정상(겹침·삐져나옴 0). P-505는 앞(−z)으로 20 cm 나가 롤테이너 밖 + 지지 33 % → 앞으로 떨어짐",
+  "placements": [
+    { "order": 1, "parcel": "P-501", "dims_cm": [80, 50, 30], "pos_cm": [0, 0, 0],    "rot_deg": 90, "weight_kg": 9.0, "fragile": false },
+    { "order": 2, "parcel": "P-502", "dims_cm": [80, 50, 30], "pos_cm": [50, 0, 0],   "rot_deg": 90, "weight_kg": 8.0, "fragile": false },
+    { "order": 3, "parcel": "P-503", "dims_cm": [80, 50, 20], "pos_cm": [0, 30, 0],   "rot_deg": 90, "weight_kg": 5.0, "fragile": false },
+    { "order": 4, "parcel": "P-504", "dims_cm": [60, 40, 20], "pos_cm": [55, 30, 20], "rot_deg": 90, "weight_kg": 3.0, "fragile": false },
+    { "order": 5, "parcel": "P-505", "dims_cm": [40, 30, 20], "pos_cm": [55, 30, -20],"rot_deg": 0,  "weight_kg": 2.0, "fragile": false }
+  ]
+}

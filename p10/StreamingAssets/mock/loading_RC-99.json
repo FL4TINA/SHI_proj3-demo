@@ -1,0 +1,16 @@
+{
+  "container": "RC-99",
+  "camp": "camp-test",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P7 테스트: 받침 부족 배치. 예상 붕괴 = P-103(33% 걸침, 무게중심 밖), P-104(공중), P-106(작은 상자 위 큰 상자, 19%)",
+  "placements": [
+    { "order": 1, "parcel": "P-101", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 0],   "rot_deg": 0, "weight_kg": 6.0, "fragile": false },
+    { "order": 2, "parcel": "P-102", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 40],  "rot_deg": 0, "weight_kg": 6.0, "fragile": false },
+    { "order": 3, "parcel": "P-105", "dims_cm": [20, 15, 10], "pos_cm": [60, 0, 0],  "rot_deg": 0, "weight_kg": 2.0, "fragile": false },
+    { "order": 4, "parcel": "P-106", "dims_cm": [40, 40, 10], "pos_cm": [55, 10, 0], "rot_deg": 0, "weight_kg": 1.5, "fragile": false },
+    { "order": 5, "parcel": "P-107", "dims_cm": [50, 40, 20], "pos_cm": [0, 30, 40], "rot_deg": 0, "weight_kg": 2.0, "fragile": false },
+    { "order": 6, "parcel": "P-103", "dims_cm": [60, 40, 20], "pos_cm": [30, 30, 0], "rot_deg": 0, "weight_kg": 2.0, "fragile": false },
+    { "order": 7, "parcel": "P-104", "dims_cm": [40, 30, 20], "pos_cm": [55, 60, 45],"rot_deg": 0, "weight_kg": 1.0, "fragile": false }
+  ]
+}
