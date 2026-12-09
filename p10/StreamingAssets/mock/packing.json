@@ -1,5 +1,23 @@
 [
-  { "order_id": "O-55012", "items": ["8801000000028"], "box": "B2", "box_size_cm": [32, 10, 22], "fill_ratio": 0.68 },
-  { "order_id": "O-55013", "items": ["8801000000011", "8801000000035"], "box": "B1", "box_size_cm": [27, 11, 13], "fill_ratio": 0.50 },
-  { "order_id": "O-55014", "items": ["8801000000011", "8801000000028", "8801000000035"], "box": "B3", "box_size_cm": [34, 25, 21], "fill_ratio": 0.38 }
+  {"order_id": "O-55101", "parcel": "O-55101", "zone": "ambient", "items": ["8809128630425", "8805332960051"], "box": "B103", "box_size_cm": [40.5, 40, 30], "fill_ratio": 0.51},
+  {"order_id": "O-55102", "parcel": "O-55102", "zone": "ambient", "items": ["8805332960051", "8806363005070"], "box": "B014", "box_size_cm": [50, 30, 30], "fill_ratio": 0.51},
+  {"order_id": "O-55103", "parcel": "O-55103", "zone": "ambient", "items": ["8807953008228", "8805332960051"], "box": "B028", "box_size_cm": [41, 31, 28], "fill_ratio": 0.51},
+  {"order_id": "O-55104", "parcel": "O-55104", "zone": "ambient", "items": ["8807953008228", "8805332960051"], "box": "B028", "box_size_cm": [41, 31, 28], "fill_ratio": 0.51},
+  {"order_id": "O-55105", "parcel": "O-55105", "zone": "ambient", "items": ["8805332963199", "8805332960051"], "box": "B028", "box_size_cm": [41, 31, 28], "fill_ratio": 0.51},
+  {"order_id": "O-55106", "parcel": "O-55106", "zone": "ambient", "items": ["8805332960051", "8804103114938"], "box": "B028", "box_size_cm": [41, 31, 28], "fill_ratio": 0.51},
+  {"order_id": "O-55107", "parcel": "O-55107", "zone": "ambient", "items": ["8805332960051", "8807487890061"], "box": "B028", "box_size_cm": [41, 31, 28], "fill_ratio": 0.51},
+  {"order_id": "O-55108", "parcel": "O-55108", "zone": "ambient", "items": ["8805332960051", "8808482916961"], "box": "B028", "box_size_cm": [41, 31, 28], "fill_ratio": 0.5},
+  {"order_id": "O-55109", "parcel": "O-55109", "zone": "ambient", "items": ["8801007420387"], "box": "B082", "box_size_cm": [40, 31, 31], "fill_ratio": 0.5},
+  {"order_id": "O-55110", "parcel": "O-55110", "zone": "ambient", "items": ["8805017210334", "8806388925650"], "box": "B023", "box_size_cm": [40, 30, 10], "fill_ratio": 0.51},
+  {"order_id": "O-55111", "parcel": "O-55111", "zone": "ambient", "items": ["8806363005070", "8809245363312"], "box": "B088", "box_size_cm": [29, 26, 20], "fill_ratio": 0.51},
+  {"order_id": "O-55112", "parcel": "O-55112-F", "zone": "cold", "items": ["8801759000592", "15900512987320"], "box": "F6", "box_size_cm": [50, 40, 40], "fill_ratio": 0.45},
+  {"order_id": "O-55103", "parcel": "O-55103-F", "zone": "cold", "items": ["15900512987320"], "box": "F6", "box_size_cm": [50, 40, 40], "fill_ratio": 0.37},
+  {"order_id": "O-55106", "parcel": "O-55106-F", "zone": "cold", "items": ["15900512987320"], "box": "F6", "box_size_cm": [50, 40, 40], "fill_ratio": 0.37},
+  {"order_id": "O-55113", "parcel": "O-55113-F", "zone": "cold", "items": ["15900512987320"], "box": "F6", "box_size_cm": [50, 40, 40], "fill_ratio": 0.37},
+  {"order_id": "O-55101", "parcel": "O-55101-F", "zone": "cold", "items": ["8801759000592", "8801052774008"], "box": "F5", "box_size_cm": [44, 34, 28], "fill_ratio": 0.44},
+  {"order_id": "O-55114", "parcel": "O-55114-F", "zone": "cold", "items": ["8801759000592", "8801052774008"], "box": "F5", "box_size_cm": [44, 34, 28], "fill_ratio": 0.44},
+  {"order_id": "O-55105", "parcel": "O-55105-F", "zone": "cold", "items": ["8809050505204"], "box": "F4", "box_size_cm": [36, 30, 30], "fill_ratio": 0.28},
+  {"order_id": "O-55115", "parcel": "O-55115-F", "zone": "cold", "items": ["8801052101316"], "box": "F1", "box_size_cm": [38, 20, 18], "fill_ratio": 0.31},
+  {"order_id": "O-55107", "parcel": "O-55107-F", "zone": "cold", "items": ["8801052101316"], "box": "F1", "box_size_cm": [38, 20, 18], "fill_ratio": 0.31},
+  {"order_id": "O-55116", "parcel": "O-55116-F", "zone": "cold", "items": ["8801759000592"], "box": "F3", "box_size_cm": [40, 30, 18], "fill_ratio": 0.44}
 ]

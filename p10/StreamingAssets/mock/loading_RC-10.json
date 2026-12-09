@@ -1,0 +1,20 @@
+{
+  "container": "RC-10",
+  "camp": "camp-A",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P10 출고 흐름용 (Editor/MockOrderGenerator). 1층 상온 롤테이너. parcel = packing.json의 parcel(O-…), dims_cm = 상자 바깥 크기",
+  "placements": [
+    {"order": 1, "parcel": "O-55101", "dims_cm": [40.5, 40, 30], "pos_cm": [0, 0, 0], "rot_deg": 0, "weight_kg": 2.4, "fragile": false},
+    {"order": 2, "parcel": "O-55102", "dims_cm": [50, 30, 30], "pos_cm": [40.5, 0, 0], "rot_deg": 0, "weight_kg": 1.8, "fragile": false},
+    {"order": 3, "parcel": "O-55103", "dims_cm": [41, 31, 28], "pos_cm": [40.5, 0, 30], "rot_deg": 0, "weight_kg": 1.1, "fragile": false},
+    {"order": 4, "parcel": "O-55104", "dims_cm": [41, 31, 28], "pos_cm": [40.5, 28, 30], "rot_deg": 0, "weight_kg": 1.1, "fragile": false},
+    {"order": 5, "parcel": "O-55105", "dims_cm": [41, 31, 28], "pos_cm": [0, 30, 0], "rot_deg": 90, "weight_kg": 1.1, "fragile": false},
+    {"order": 6, "parcel": "O-55106", "dims_cm": [41, 31, 28], "pos_cm": [31, 56, 30], "rot_deg": 0, "weight_kg": 1.1, "fragile": false},
+    {"order": 7, "parcel": "O-55107", "dims_cm": [41, 31, 28], "pos_cm": [0, 58, 0], "rot_deg": 90, "weight_kg": 1.1, "fragile": false},
+    {"order": 8, "parcel": "O-55108", "dims_cm": [41, 31, 28], "pos_cm": [31, 84, 30], "rot_deg": 0, "weight_kg": 1.1, "fragile": false},
+    {"order": 9, "parcel": "O-55109", "dims_cm": [40, 31, 31], "pos_cm": [0, 0, 41], "rot_deg": 0, "weight_kg": 17.9, "fragile": true},
+    {"order": 10, "parcel": "O-55110", "dims_cm": [40, 30, 10], "pos_cm": [31, 30, 0], "rot_deg": 0, "weight_kg": 1.6, "fragile": true},
+    {"order": 11, "parcel": "O-55111", "dims_cm": [29, 26, 20], "pos_cm": [71, 30, 0], "rot_deg": 90, "weight_kg": 1.4, "fragile": true}
+  ]
+}

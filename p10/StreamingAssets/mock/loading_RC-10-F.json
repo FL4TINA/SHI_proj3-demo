@@ -1,0 +1,19 @@
+{
+  "container": "RC-10-F",
+  "camp": "camp-A",
+  "robot": "arm-2",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P10 출고 흐름용 (Editor/MockOrderGenerator). 2층 냉동 층 보냉 롤테이너. parcel = packing.json의 parcel(O-…-F), dims_cm = 상자 바깥 크기",
+  "placements": [
+    {"order": 1, "parcel": "O-55112-F", "dims_cm": [50, 40, 40], "pos_cm": [0, 0, 0], "rot_deg": 0, "weight_kg": 14.8, "fragile": false},
+    {"order": 2, "parcel": "O-55103-F", "dims_cm": [50, 40, 40], "pos_cm": [50, 0, 0], "rot_deg": 0, "weight_kg": 14, "fragile": false},
+    {"order": 3, "parcel": "O-55106-F", "dims_cm": [50, 40, 40], "pos_cm": [0, 0, 40], "rot_deg": 0, "weight_kg": 14, "fragile": false},
+    {"order": 4, "parcel": "O-55113-F", "dims_cm": [50, 40, 40], "pos_cm": [50, 0, 40], "rot_deg": 0, "weight_kg": 14, "fragile": false},
+    {"order": 5, "parcel": "O-55101-F", "dims_cm": [44, 34, 28], "pos_cm": [0, 40, 0], "rot_deg": 0, "weight_kg": 7.1, "fragile": false},
+    {"order": 6, "parcel": "O-55114-F", "dims_cm": [44, 34, 28], "pos_cm": [44, 40, 0], "rot_deg": 0, "weight_kg": 7.1, "fragile": false},
+    {"order": 7, "parcel": "O-55105-F", "dims_cm": [36, 30, 30], "pos_cm": [0, 40, 34], "rot_deg": 0, "weight_kg": 4.4, "fragile": false},
+    {"order": 8, "parcel": "O-55115-F", "dims_cm": [38, 20, 18], "pos_cm": [36, 40, 34], "rot_deg": 0, "weight_kg": 1.9, "fragile": false},
+    {"order": 9, "parcel": "O-55107-F", "dims_cm": [38, 20, 18], "pos_cm": [74, 40, 34], "rot_deg": 90, "weight_kg": 1.9, "fragile": false},
+    {"order": 10, "parcel": "O-55116-F", "dims_cm": [40, 30, 18], "pos_cm": [44, 58, 34], "rot_deg": 0, "weight_kg": 1.7, "fragile": false}
+  ]
+}
