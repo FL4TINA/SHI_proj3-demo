@@ -1,0 +1,98 @@
+{
+  "container": "EX-2",
+  "camp": "camp-example",
+  "robot": "arm-1",
+  "container_inner_cm": [
+    100,
+    160,
+    80
+  ],
+  "_note": "배치 실패 예시 2 · 옆으로 삐져나옴: EX-203을 90° 돌리면 긴 변 60 cm가 깊이(z)로 가서 z 40 ~ 100, 롤테이너 깊이 80을 20 cm 넘는다 (회전 축 교환 실수). Metrics.FindOutOfBounds가 잡는다",
+  "placements": [
+    {
+      "order": 1,
+      "parcel": "EX-201",
+      "dims_cm": [
+        50,
+        40,
+        30
+      ],
+      "pos_cm": [
+        0,
+        0,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 7.2,
+      "fragile": false
+    },
+    {
+      "order": 2,
+      "parcel": "EX-202",
+      "dims_cm": [
+        50,
+        40,
+        30
+      ],
+      "pos_cm": [
+        50,
+        0,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 6.4,
+      "fragile": false
+    },
+    {
+      "order": 3,
+      "parcel": "EX-203",
+      "dims_cm": [
+        60,
+        45,
+        30
+      ],
+      "pos_cm": [
+        0,
+        0,
+        40
+      ],
+      "rot_deg": 90,
+      "weight_kg": 5.6,
+      "fragile": false
+    },
+    {
+      "order": 4,
+      "parcel": "EX-204",
+      "dims_cm": [
+        50,
+        40,
+        30
+      ],
+      "pos_cm": [
+        50,
+        0,
+        40
+      ],
+      "rot_deg": 0,
+      "weight_kg": 4.8,
+      "fragile": false
+    },
+    {
+      "order": 5,
+      "parcel": "EX-205",
+      "dims_cm": [
+        50,
+        40,
+        25
+      ],
+      "pos_cm": [
+        0,
+        30,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 4.0,
+      "fragile": false
+    }
+  ]
+}

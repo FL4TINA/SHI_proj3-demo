@@ -1,0 +1,98 @@
+{
+  "container": "EX-3",
+  "camp": "camp-example",
+  "robot": "arm-1",
+  "container_inner_cm": [
+    100,
+    160,
+    80
+  ],
+  "_note": "배치 실패 예시 3 · 높이 초과: 같은 칸에 45 cm 상자 4층 = 180 cm, 롤테이너 내부 높이 160을 20 cm 넘는다 (높이 제한 없이 쌓음). Metrics.FindOutOfBounds가 잡는다",
+  "placements": [
+    {
+      "order": 1,
+      "parcel": "EX-301",
+      "dims_cm": [
+        60,
+        50,
+        45
+      ],
+      "pos_cm": [
+        0,
+        0,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 7.2,
+      "fragile": false
+    },
+    {
+      "order": 2,
+      "parcel": "EX-302",
+      "dims_cm": [
+        60,
+        50,
+        45
+      ],
+      "pos_cm": [
+        0,
+        45,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 6.4,
+      "fragile": false
+    },
+    {
+      "order": 3,
+      "parcel": "EX-303",
+      "dims_cm": [
+        60,
+        50,
+        45
+      ],
+      "pos_cm": [
+        0,
+        90,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 5.6,
+      "fragile": false
+    },
+    {
+      "order": 4,
+      "parcel": "EX-304",
+      "dims_cm": [
+        60,
+        50,
+        45
+      ],
+      "pos_cm": [
+        0,
+        135,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 4.8,
+      "fragile": false
+    },
+    {
+      "order": 5,
+      "parcel": "EX-305",
+      "dims_cm": [
+        40,
+        30,
+        30
+      ],
+      "pos_cm": [
+        60,
+        0,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 4.0,
+      "fragile": false
+    }
+  ]
+}

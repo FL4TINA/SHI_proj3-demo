@@ -1,0 +1,115 @@
+{
+  "container": "EX-1",
+  "camp": "camp-example",
+  "robot": "arm-1",
+  "container_inner_cm": [
+    100,
+    160,
+    80
+  ],
+  "_note": "배치 실패 예시 1 · 겹침: EX-104가 EX-103 자리를 x로 10 cm 침범 (배치 엔진이 앞 상자 크기를 실측 전 예측값으로 계산). Metrics.FindOverlaps가 잡는다",
+  "placements": [
+    {
+      "order": 1,
+      "parcel": "EX-101",
+      "dims_cm": [
+        50,
+        40,
+        30
+      ],
+      "pos_cm": [
+        0,
+        0,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 7.2,
+      "fragile": false
+    },
+    {
+      "order": 2,
+      "parcel": "EX-102",
+      "dims_cm": [
+        50,
+        40,
+        30
+      ],
+      "pos_cm": [
+        50,
+        0,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 6.4,
+      "fragile": false
+    },
+    {
+      "order": 3,
+      "parcel": "EX-103",
+      "dims_cm": [
+        50,
+        40,
+        30
+      ],
+      "pos_cm": [
+        0,
+        0,
+        40
+      ],
+      "rot_deg": 0,
+      "weight_kg": 5.6,
+      "fragile": false
+    },
+    {
+      "order": 4,
+      "parcel": "EX-104",
+      "dims_cm": [
+        50,
+        40,
+        30
+      ],
+      "pos_cm": [
+        40,
+        0,
+        40
+      ],
+      "rot_deg": 0,
+      "weight_kg": 4.8,
+      "fragile": false
+    },
+    {
+      "order": 5,
+      "parcel": "EX-105",
+      "dims_cm": [
+        50,
+        40,
+        25
+      ],
+      "pos_cm": [
+        0,
+        30,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 4.0,
+      "fragile": false
+    },
+    {
+      "order": 6,
+      "parcel": "EX-106",
+      "dims_cm": [
+        50,
+        40,
+        25
+      ],
+      "pos_cm": [
+        50,
+        30,
+        0
+      ],
+      "rot_deg": 0,
+      "weight_kg": 3.2,
+      "fragile": false
+    }
+  ]
+}
