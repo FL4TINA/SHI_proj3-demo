@@ -1,0 +1,19 @@
+{
+  "container": "RC-10",
+  "camp": "camp-A",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P10 출고 흐름용 (Editor/MockOrderGenerator). parcel = packing.json의 parcel(O-…), dims_cm = 상자 바깥 크기",
+  "placements": [
+    {"order": 1, "parcel": "O-55101", "dims_cm": [36, 24, 23], "pos_cm": [0, 0, 0], "rot_deg": 0, "weight_kg": 1.5, "fragile": false},
+    {"order": 2, "parcel": "O-55102", "dims_cm": [31, 22, 21], "pos_cm": [36, 0, 0], "rot_deg": 0, "weight_kg": 1.3, "fragile": false},
+    {"order": 3, "parcel": "O-55103", "dims_cm": [45, 32, 30], "pos_cm": [67, 0, 0], "rot_deg": 90, "weight_kg": 18.2, "fragile": true},
+    {"order": 4, "parcel": "O-55104", "dims_cm": [40, 31, 31], "pos_cm": [36, 0, 22], "rot_deg": 90, "weight_kg": 17.9, "fragile": true},
+    {"order": 5, "parcel": "O-55105", "dims_cm": [34, 25, 21], "pos_cm": [0, 0, 24], "rot_deg": 0, "weight_kg": 5.3, "fragile": true},
+    {"order": 6, "parcel": "O-55106", "dims_cm": [35, 27, 23], "pos_cm": [67, 0, 45], "rot_deg": 90, "weight_kg": 3.7, "fragile": true},
+    {"order": 7, "parcel": "O-55107", "dims_cm": [33, 18, 16], "pos_cm": [0, 0, 49], "rot_deg": 0, "weight_kg": 3.2, "fragile": true},
+    {"order": 8, "parcel": "O-55108", "dims_cm": [24, 16, 15], "pos_cm": [33, 0, 62], "rot_deg": 0, "weight_kg": 1.6, "fragile": true},
+    {"order": 9, "parcel": "O-55109", "dims_cm": [28, 19, 18], "pos_cm": [0, 23, 0], "rot_deg": 0, "weight_kg": 1.4, "fragile": true},
+    {"order": 10, "parcel": "O-55110", "dims_cm": [28, 20, 6], "pos_cm": [36, 21, 0], "rot_deg": 0, "weight_kg": 0.9, "fragile": true}
+  ]
+}

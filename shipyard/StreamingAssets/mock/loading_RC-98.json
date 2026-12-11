@@ -1,0 +1,17 @@
+{
+  "container": "RC-98",
+  "camp": "camp-test",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P7 테스트: 물리적으로는 안정, 무게 규칙만 위반. 예상 = 무거운 것 위(P-202 9kg → P-201 1kg), 파손주의 위 짐(P-204 → P-203)",
+  "placements": [
+    { "order": 1, "parcel": "P-201", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 0],   "rot_deg": 0, "weight_kg": 1.0, "fragile": false },
+    { "order": 2, "parcel": "P-203", "dims_cm": [50, 40, 30], "pos_cm": [50, 0, 0],  "rot_deg": 0, "weight_kg": 2.0, "fragile": true },
+    { "order": 3, "parcel": "P-205", "dims_cm": [50, 40, 30], "pos_cm": [0, 0, 40],  "rot_deg": 0, "weight_kg": 6.0, "fragile": false },
+    { "order": 4, "parcel": "P-207", "dims_cm": [50, 40, 30], "pos_cm": [50, 0, 40], "rot_deg": 0, "weight_kg": 5.0, "fragile": false },
+    { "order": 5, "parcel": "P-202", "dims_cm": [50, 40, 25], "pos_cm": [0, 30, 0],  "rot_deg": 0, "weight_kg": 9.0, "fragile": false },
+    { "order": 6, "parcel": "P-204", "dims_cm": [50, 40, 20], "pos_cm": [50, 30, 0], "rot_deg": 0, "weight_kg": 1.5, "fragile": false },
+    { "order": 7, "parcel": "P-206", "dims_cm": [50, 40, 25], "pos_cm": [0, 30, 40], "rot_deg": 0, "weight_kg": 3.0, "fragile": false },
+    { "order": 8, "parcel": "P-208", "dims_cm": [45, 35, 20], "pos_cm": [50, 30, 40],"rot_deg": 0, "weight_kg": 0.8, "fragile": true }
+  ]
+}

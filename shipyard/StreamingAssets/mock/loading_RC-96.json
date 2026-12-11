@@ -1,0 +1,15 @@
+{
+  "container": "RC-96",
+  "camp": "camp-test",
+  "robot": "arm-1",
+  "container_inner_cm": [100, 160, 80],
+  "_note": "P7 다리 + 연쇄 붕괴. 왼쪽: 10 cm 틈을 건너는 다리(P-403, 지지 80 %) → 안정. 오른쪽: 작은 상자 위 큰 상자(P-405) 붕괴 → 그 위에 온전히 얹힌 P-406도 같이 (직접 예측 FindUnsupported는 P-405만, 연쇄 포함 FindAtRisk는 P-406까지)",
+  "placements": [
+    { "order": 1, "parcel": "P-401", "dims_cm": [40, 20, 15], "pos_cm": [0, 0, 0],   "rot_deg": 90, "weight_kg": 4.0, "fragile": false },
+    { "order": 2, "parcel": "P-402", "dims_cm": [40, 20, 15], "pos_cm": [30, 0, 0],  "rot_deg": 90, "weight_kg": 4.0, "fragile": false },
+    { "order": 3, "parcel": "P-403", "dims_cm": [50, 40, 10], "pos_cm": [0, 15, 0],  "rot_deg": 0,  "weight_kg": 2.0, "fragile": false },
+    { "order": 4, "parcel": "P-404", "dims_cm": [20, 15, 10], "pos_cm": [60, 0, 0],  "rot_deg": 0,  "weight_kg": 3.0, "fragile": false },
+    { "order": 5, "parcel": "P-405", "dims_cm": [40, 40, 10], "pos_cm": [55, 10, 0], "rot_deg": 0,  "weight_kg": 1.5, "fragile": false },
+    { "order": 6, "parcel": "P-406", "dims_cm": [30, 30, 10], "pos_cm": [60, 20, 5], "rot_deg": 0,  "weight_kg": 1.0, "fragile": false }
+  ]
+}
