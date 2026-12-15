@@ -1,1523 +1,1684 @@
 {
-    "plan_id": "SITE-MOCK-01",
+    "plan_id": "SITE-MOCK-02",
     "blocks": [
         {
             "block_id": "B-001",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 104.5999984741211,
+            "in_yard_at_start": false,
+            "release_min": -480.0,
+            "ship_out_min": 179.6999969482422,
             "yard_slot": ""
         },
         {
             "block_id": "B-002",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 135.5,
+            "in_yard_at_start": false,
+            "release_min": -470.0,
+            "ship_out_min": 211.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-003",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 336.0,
+            "in_yard_at_start": false,
+            "release_min": -460.0,
+            "ship_out_min": 363.1000061035156,
             "yard_slot": ""
         },
         {
             "block_id": "B-004",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 295.79998779296875,
+            "in_yard_at_start": false,
+            "release_min": -450.0,
+            "ship_out_min": 344.70001220703125,
             "yard_slot": ""
         },
         {
             "block_id": "B-005",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 34.599998474121094,
+            "in_yard_at_start": false,
+            "release_min": -440.0,
+            "ship_out_min": 170.3000030517578,
             "yard_slot": ""
         },
         {
             "block_id": "B-006",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 160.3000030517578,
+            "in_yard_at_start": false,
+            "release_min": -430.0,
+            "ship_out_min": 269.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-007",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 86.5999984741211,
+            "in_yard_at_start": false,
+            "release_min": -420.0,
+            "ship_out_min": 227.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-008",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 354.20001220703125,
+            "in_yard_at_start": false,
+            "release_min": -410.0,
+            "ship_out_min": 425.8999938964844,
             "yard_slot": ""
         },
         {
             "block_id": "B-009",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 70.5999984741211,
+            "in_yard_at_start": false,
+            "release_min": -400.0,
+            "ship_out_min": 235.6999969482422,
             "yard_slot": ""
         },
         {
             "block_id": "B-010",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 43.599998474121094,
+            "in_yard_at_start": false,
+            "release_min": -390.0,
+            "ship_out_min": 226.6999969482422,
             "yard_slot": ""
         },
         {
             "block_id": "B-011",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 349.29998779296875,
+            "in_yard_at_start": false,
+            "release_min": -380.0,
+            "ship_out_min": 452.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-012",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 214.39999389648438,
+            "in_yard_at_start": false,
+            "release_min": -370.0,
+            "ship_out_min": 367.20001220703125,
             "yard_slot": ""
         },
         {
             "block_id": "B-013",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 220.0,
+            "in_yard_at_start": false,
+            "release_min": -360.0,
+            "ship_out_min": 381.20001220703125,
             "yard_slot": ""
         },
         {
             "block_id": "B-014",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 106.30000305175781,
+            "in_yard_at_start": false,
+            "release_min": -350.0,
+            "ship_out_min": 310.8999938964844,
             "yard_slot": ""
         },
         {
             "block_id": "B-015",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 240.1999969482422,
+            "in_yard_at_start": false,
+            "release_min": -340.0,
+            "ship_out_min": 415.3999938964844,
             "yard_slot": ""
         },
         {
             "block_id": "B-016",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 252.60000610351563,
+            "in_yard_at_start": false,
+            "release_min": -330.0,
+            "ship_out_min": 434.20001220703125,
             "yard_slot": ""
         },
         {
             "block_id": "B-017",
-            "in_yard_at_start": true,
-            "release_min": 0.0,
-            "ship_out_min": 250.60000610351563,
+            "in_yard_at_start": false,
+            "release_min": -320.0,
+            "ship_out_min": 442.79998779296875,
             "yard_slot": ""
         },
         {
             "block_id": "B-018",
             "in_yard_at_start": false,
-            "release_min": 0.0,
-            "ship_out_min": 148.39999389648438,
+            "release_min": -310.0,
+            "ship_out_min": 333.3999938964844,
             "yard_slot": ""
         },
         {
             "block_id": "B-019",
             "in_yard_at_start": false,
-            "release_min": 5.5,
-            "ship_out_min": 227.3000030517578,
+            "release_min": -300.0,
+            "ship_out_min": 416.79998779296875,
             "yard_slot": ""
         },
         {
             "block_id": "B-020",
             "in_yard_at_start": false,
-            "release_min": 11.0,
-            "ship_out_min": 148.89999389648438,
+            "release_min": -290.0,
+            "ship_out_min": 342.8999938964844,
             "yard_slot": ""
         },
         {
             "block_id": "B-021",
             "in_yard_at_start": false,
-            "release_min": 16.5,
-            "ship_out_min": 320.1000061035156,
+            "release_min": -280.0,
+            "ship_out_min": 518.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-022",
             "in_yard_at_start": false,
-            "release_min": 22.0,
-            "ship_out_min": 233.39999389648438,
+            "release_min": -270.0,
+            "ship_out_min": 436.3999938964844,
             "yard_slot": ""
         },
         {
             "block_id": "B-023",
             "in_yard_at_start": false,
-            "release_min": 27.5,
-            "ship_out_min": 172.5,
+            "release_min": -260.0,
+            "ship_out_min": 380.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-024",
             "in_yard_at_start": false,
-            "release_min": 33.0,
-            "ship_out_min": 283.3999938964844,
+            "release_min": -250.0,
+            "ship_out_min": 495.3999938964844,
             "yard_slot": ""
         },
         {
             "block_id": "B-025",
             "in_yard_at_start": false,
-            "release_min": 38.5,
-            "ship_out_min": 177.10000610351563,
+            "release_min": -240.0,
+            "ship_out_min": 393.6000061035156,
             "yard_slot": ""
         },
         {
             "block_id": "B-026",
             "in_yard_at_start": false,
-            "release_min": 44.0,
-            "ship_out_min": 200.10000610351563,
+            "release_min": -230.0,
+            "ship_out_min": 421.1000061035156,
             "yard_slot": ""
         },
         {
             "block_id": "B-027",
             "in_yard_at_start": false,
-            "release_min": 49.5,
-            "ship_out_min": 220.6999969482422,
+            "release_min": -220.0,
+            "ship_out_min": 446.20001220703125,
             "yard_slot": ""
         },
         {
             "block_id": "B-028",
             "in_yard_at_start": false,
-            "release_min": 55.0,
-            "ship_out_min": 231.10000610351563,
+            "release_min": -210.0,
+            "ship_out_min": 461.1000061035156,
             "yard_slot": ""
         },
         {
             "block_id": "B-029",
             "in_yard_at_start": false,
-            "release_min": 60.5,
-            "ship_out_min": 247.0,
+            "release_min": -200.0,
+            "ship_out_min": 481.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-030",
             "in_yard_at_start": false,
-            "release_min": 66.0,
-            "ship_out_min": 334.0,
+            "release_min": -190.0,
+            "ship_out_min": 573.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-031",
             "in_yard_at_start": false,
-            "release_min": 71.5,
-            "ship_out_min": 250.1999969482422,
+            "release_min": -180.0,
+            "ship_out_min": 493.70001220703125,
             "yard_slot": ""
         },
         {
             "block_id": "B-032",
             "in_yard_at_start": false,
-            "release_min": 77.0,
-            "ship_out_min": 339.20001220703125,
+            "release_min": -170.0,
+            "ship_out_min": 587.2000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-033",
             "in_yard_at_start": false,
-            "release_min": 82.5,
-            "ship_out_min": 386.6000061035156,
+            "release_min": -160.0,
+            "ship_out_min": 639.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-034",
             "in_yard_at_start": false,
-            "release_min": 88.0,
-            "ship_out_min": 236.5,
+            "release_min": -150.0,
+            "ship_out_min": 493.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-035",
             "in_yard_at_start": false,
-            "release_min": 93.5,
-            "ship_out_min": 297.29998779296875,
+            "release_min": -140.0,
+            "ship_out_min": 558.7999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-036",
             "in_yard_at_start": false,
-            "release_min": 99.0,
-            "ship_out_min": 314.8999938964844,
+            "release_min": -130.0,
+            "ship_out_min": 580.9000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-037",
             "in_yard_at_start": false,
-            "release_min": 104.5,
-            "ship_out_min": 234.5,
+            "release_min": -120.0,
+            "ship_out_min": 505.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-038",
             "in_yard_at_start": false,
-            "release_min": 110.0,
-            "ship_out_min": 389.70001220703125,
+            "release_min": -110.0,
+            "ship_out_min": 664.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-039",
             "in_yard_at_start": false,
-            "release_min": 115.5,
-            "ship_out_min": 317.6000061035156,
+            "release_min": -100.0,
+            "ship_out_min": 597.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-040",
             "in_yard_at_start": false,
-            "release_min": 121.0,
-            "ship_out_min": 451.3999938964844,
+            "release_min": -90.0,
+            "ship_out_min": 735.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-041",
             "in_yard_at_start": false,
-            "release_min": 126.5,
-            "ship_out_min": 241.6999969482422,
+            "release_min": -80.0,
+            "ship_out_min": 530.2000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-042",
             "in_yard_at_start": false,
-            "release_min": 132.0,
-            "ship_out_min": 263.5,
+            "release_min": -70.0,
+            "ship_out_min": 556.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-043",
             "in_yard_at_start": false,
-            "release_min": 137.5,
-            "ship_out_min": 267.20001220703125,
+            "release_min": -60.0,
+            "ship_out_min": 564.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-044",
             "in_yard_at_start": false,
-            "release_min": 143.0,
-            "ship_out_min": 480.79998779296875,
+            "release_min": -50.0,
+            "ship_out_min": 782.7999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-045",
             "in_yard_at_start": false,
-            "release_min": 148.5,
-            "ship_out_min": 324.5,
+            "release_min": -40.0,
+            "ship_out_min": 631.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-046",
             "in_yard_at_start": false,
-            "release_min": 154.0,
-            "ship_out_min": 345.0,
+            "release_min": -30.0,
+            "ship_out_min": 656.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-047",
             "in_yard_at_start": false,
-            "release_min": 159.5,
-            "ship_out_min": 403.79998779296875,
+            "release_min": -20.0,
+            "ship_out_min": 719.2999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-048",
             "in_yard_at_start": false,
-            "release_min": 165.0,
-            "ship_out_min": 380.0,
+            "release_min": -10.0,
+            "ship_out_min": 700.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-049",
             "in_yard_at_start": false,
-            "release_min": 170.5,
-            "ship_out_min": 276.20001220703125,
+            "release_min": 0.0,
+            "ship_out_min": 600.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-050",
             "in_yard_at_start": false,
-            "release_min": 176.0,
-            "ship_out_min": 457.70001220703125,
+            "release_min": 10.0,
+            "ship_out_min": 786.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-051",
             "in_yard_at_start": false,
-            "release_min": 181.5,
-            "ship_out_min": 303.70001220703125,
+            "release_min": 20.0,
+            "ship_out_min": 637.2000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-052",
             "in_yard_at_start": false,
-            "release_min": 187.0,
-            "ship_out_min": 464.3999938964844,
+            "release_min": 30.0,
+            "ship_out_min": 802.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-053",
             "in_yard_at_start": false,
-            "release_min": 192.5,
-            "ship_out_min": 358.1000061035156,
+            "release_min": 40.0,
+            "ship_out_min": 700.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-054",
             "in_yard_at_start": false,
-            "release_min": 198.0,
-            "ship_out_min": 408.29998779296875,
+            "release_min": 50.0,
+            "ship_out_min": 755.2999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-055",
             "in_yard_at_start": false,
-            "release_min": 203.5,
-            "ship_out_min": 463.5,
+            "release_min": 60.0,
+            "ship_out_min": 815.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-056",
             "in_yard_at_start": false,
-            "release_min": 209.0,
-            "ship_out_min": 507.29998779296875,
+            "release_min": 70.0,
+            "ship_out_min": 863.2999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-057",
             "in_yard_at_start": false,
-            "release_min": 214.5,
-            "ship_out_min": 361.0,
+            "release_min": 80.0,
+            "ship_out_min": 721.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-058",
             "in_yard_at_start": false,
-            "release_min": 220.0,
-            "ship_out_min": 402.70001220703125,
+            "release_min": 90.0,
+            "ship_out_min": 767.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-059",
             "in_yard_at_start": false,
-            "release_min": 225.5,
-            "ship_out_min": 491.6000061035156,
+            "release_min": 100.0,
+            "ship_out_min": 861.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-060",
             "in_yard_at_start": false,
-            "release_min": 231.0,
-            "ship_out_min": 535.2000122070313,
+            "release_min": 110.0,
+            "ship_out_min": 909.2000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-061",
             "in_yard_at_start": false,
-            "release_min": 236.5,
-            "ship_out_min": 374.29998779296875,
+            "release_min": 120.0,
+            "ship_out_min": 752.7999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-062",
             "in_yard_at_start": false,
-            "release_min": 242.0,
-            "ship_out_min": 562.9000244140625,
+            "release_min": 130.0,
+            "ship_out_min": 945.9000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-063",
             "in_yard_at_start": false,
-            "release_min": 247.5,
-            "ship_out_min": 506.8999938964844,
+            "release_min": 140.0,
+            "ship_out_min": 894.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-064",
             "in_yard_at_start": false,
-            "release_min": 253.0,
-            "ship_out_min": 470.70001220703125,
+            "release_min": 150.0,
+            "ship_out_min": 862.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-065",
             "in_yard_at_start": false,
-            "release_min": 258.5,
-            "ship_out_min": 546.5,
+            "release_min": 160.0,
+            "ship_out_min": 943.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-066",
             "in_yard_at_start": false,
-            "release_min": 264.0,
-            "ship_out_min": 444.29998779296875,
+            "release_min": 170.0,
+            "ship_out_min": 845.2999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-067",
             "in_yard_at_start": false,
-            "release_min": 269.5,
-            "ship_out_min": 552.7000122070313,
+            "release_min": 180.0,
+            "ship_out_min": 958.2000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-068",
             "in_yard_at_start": false,
-            "release_min": 275.0,
-            "ship_out_min": 477.70001220703125,
+            "release_min": 190.0,
+            "ship_out_min": 887.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-069",
             "in_yard_at_start": false,
-            "release_min": 280.5,
-            "ship_out_min": 587.5999755859375,
+            "release_min": 200.0,
+            "ship_out_min": 1002.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-070",
             "in_yard_at_start": false,
-            "release_min": 286.0,
-            "ship_out_min": 435.5,
+            "release_min": 210.0,
+            "ship_out_min": 854.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-071",
             "in_yard_at_start": false,
-            "release_min": 291.5,
-            "ship_out_min": 535.5999755859375,
+            "release_min": 220.0,
+            "ship_out_min": 959.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-072",
             "in_yard_at_start": false,
-            "release_min": 297.0,
-            "ship_out_min": 630.0999755859375,
+            "release_min": 230.0,
+            "ship_out_min": 1058.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-073",
             "in_yard_at_start": false,
-            "release_min": 302.5,
-            "ship_out_min": 593.7000122070313,
+            "release_min": 240.0,
+            "ship_out_min": 1026.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-074",
             "in_yard_at_start": false,
-            "release_min": 308.0,
-            "ship_out_min": 544.4000244140625,
+            "release_min": 250.0,
+            "ship_out_min": 981.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-075",
             "in_yard_at_start": false,
-            "release_min": 313.5,
-            "ship_out_min": 441.29998779296875,
+            "release_min": 260.0,
+            "ship_out_min": 882.7999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-076",
             "in_yard_at_start": false,
-            "release_min": 319.0,
-            "ship_out_min": 596.0999755859375,
+            "release_min": 270.0,
+            "ship_out_min": 1042.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-077",
             "in_yard_at_start": false,
-            "release_min": 324.5,
-            "ship_out_min": 511.20001220703125,
+            "release_min": 280.0,
+            "ship_out_min": 961.7000122070313,
             "yard_slot": ""
         },
         {
             "block_id": "B-078",
             "in_yard_at_start": false,
-            "release_min": 330.0,
-            "ship_out_min": 482.29998779296875,
+            "release_min": 290.0,
+            "ship_out_min": 937.2999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-079",
             "in_yard_at_start": false,
-            "release_min": 335.5,
-            "ship_out_min": 514.7999877929688,
+            "release_min": 300.0,
+            "ship_out_min": 974.2999877929688,
             "yard_slot": ""
         },
         {
             "block_id": "B-080",
             "in_yard_at_start": false,
-            "release_min": 341.0,
-            "ship_out_min": 633.5999755859375,
+            "release_min": 310.0,
+            "ship_out_min": 1097.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-081",
             "in_yard_at_start": false,
-            "release_min": 346.5,
-            "ship_out_min": 603.2999877929688,
+            "release_min": 320.0,
+            "ship_out_min": 1071.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-082",
             "in_yard_at_start": false,
-            "release_min": 352.0,
-            "ship_out_min": 653.2000122070313,
+            "release_min": 330.0,
+            "ship_out_min": 1126.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-083",
             "in_yard_at_start": false,
-            "release_min": 357.5,
-            "ship_out_min": 532.9000244140625,
+            "release_min": 340.0,
+            "ship_out_min": 1010.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-084",
             "in_yard_at_start": false,
-            "release_min": 363.0,
-            "ship_out_min": 612.7999877929688,
+            "release_min": 350.0,
+            "ship_out_min": 1094.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-085",
             "in_yard_at_start": false,
-            "release_min": 368.5,
-            "ship_out_min": 619.2999877929688,
+            "release_min": 360.0,
+            "ship_out_min": 1105.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-086",
             "in_yard_at_start": false,
-            "release_min": 374.0,
-            "ship_out_min": 620.2999877929688,
+            "release_min": 370.0,
+            "ship_out_min": 1111.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-087",
             "in_yard_at_start": false,
-            "release_min": 379.5,
-            "ship_out_min": 581.0999755859375,
+            "release_min": 380.0,
+            "ship_out_min": 1076.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-088",
             "in_yard_at_start": false,
-            "release_min": 385.0,
-            "ship_out_min": 583.7999877929688,
+            "release_min": 390.0,
+            "ship_out_min": 1083.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-089",
             "in_yard_at_start": false,
-            "release_min": 390.5,
-            "ship_out_min": 624.0,
+            "release_min": 400.0,
+            "ship_out_min": 1128.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-090",
             "in_yard_at_start": false,
-            "release_min": 396.0,
-            "ship_out_min": 646.4000244140625,
+            "release_min": 410.0,
+            "ship_out_min": 1155.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-091",
             "in_yard_at_start": false,
-            "release_min": 401.5,
-            "ship_out_min": 575.9000244140625,
+            "release_min": 420.0,
+            "ship_out_min": 1089.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-092",
             "in_yard_at_start": false,
-            "release_min": 407.0,
-            "ship_out_min": 699.2999877929688,
+            "release_min": 430.0,
+            "ship_out_min": 1217.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-093",
             "in_yard_at_start": false,
-            "release_min": 412.5,
-            "ship_out_min": 531.0,
+            "release_min": 440.0,
+            "ship_out_min": 1053.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-094",
             "in_yard_at_start": false,
-            "release_min": 418.0,
-            "ship_out_min": 660.9000244140625,
+            "release_min": 450.0,
+            "ship_out_min": 1187.9000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-095",
             "in_yard_at_start": false,
-            "release_min": 423.5,
-            "ship_out_min": 721.0999755859375,
+            "release_min": 460.0,
+            "ship_out_min": 1252.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-096",
             "in_yard_at_start": false,
-            "release_min": 429.0,
-            "ship_out_min": 568.2999877929688,
+            "release_min": 470.0,
+            "ship_out_min": 1104.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-097",
             "in_yard_at_start": false,
-            "release_min": 434.5,
-            "ship_out_min": 651.5999755859375,
+            "release_min": 480.0,
+            "ship_out_min": 1192.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-098",
             "in_yard_at_start": false,
-            "release_min": 440.0,
-            "ship_out_min": 697.0,
+            "release_min": 490.0,
+            "ship_out_min": 1242.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-099",
             "in_yard_at_start": false,
-            "release_min": 445.5,
-            "ship_out_min": 600.2000122070313,
+            "release_min": 500.0,
+            "ship_out_min": 1149.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-100",
             "in_yard_at_start": false,
-            "release_min": 451.0,
-            "ship_out_min": 791.7999877929688,
+            "release_min": 510.0,
+            "ship_out_min": 1345.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-101",
             "in_yard_at_start": false,
-            "release_min": 456.5,
-            "ship_out_min": 709.2999877929688,
+            "release_min": 520.0,
+            "ship_out_min": 1267.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-102",
             "in_yard_at_start": false,
-            "release_min": 462.0,
-            "ship_out_min": 608.5999755859375,
+            "release_min": 530.0,
+            "ship_out_min": 1171.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-103",
             "in_yard_at_start": false,
-            "release_min": 467.5,
-            "ship_out_min": 720.2999877929688,
+            "release_min": 540.0,
+            "ship_out_min": 1287.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-104",
             "in_yard_at_start": false,
-            "release_min": 473.0,
-            "ship_out_min": 774.2000122070313,
+            "release_min": 550.0,
+            "ship_out_min": 1346.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-105",
             "in_yard_at_start": false,
-            "release_min": 478.5,
-            "ship_out_min": 621.0999755859375,
+            "release_min": 560.0,
+            "ship_out_min": 1197.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-106",
             "in_yard_at_start": false,
-            "release_min": 484.0,
-            "ship_out_min": 618.0999755859375,
+            "release_min": 570.0,
+            "ship_out_min": 1199.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-107",
             "in_yard_at_start": false,
-            "release_min": 489.5,
-            "ship_out_min": 820.5999755859375,
+            "release_min": 580.0,
+            "ship_out_min": 1406.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-108",
             "in_yard_at_start": false,
-            "release_min": 495.0,
-            "ship_out_min": 769.2000122070313,
+            "release_min": 590.0,
+            "ship_out_min": 1359.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-109",
             "in_yard_at_start": false,
-            "release_min": 500.5,
-            "ship_out_min": 688.0,
+            "release_min": 600.0,
+            "ship_out_min": 1282.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-110",
             "in_yard_at_start": false,
-            "release_min": 506.0,
-            "ship_out_min": 834.0,
+            "release_min": 610.0,
+            "ship_out_min": 1433.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-111",
             "in_yard_at_start": false,
-            "release_min": 511.5,
-            "ship_out_min": 728.2000122070313,
+            "release_min": 620.0,
+            "ship_out_min": 1331.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-112",
             "in_yard_at_start": false,
-            "release_min": 517.0,
-            "ship_out_min": 856.2000122070313,
+            "release_min": 630.0,
+            "ship_out_min": 1464.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-113",
             "in_yard_at_start": false,
-            "release_min": 522.5,
-            "ship_out_min": 630.9000244140625,
+            "release_min": 640.0,
+            "ship_out_min": 1243.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-114",
             "in_yard_at_start": false,
-            "release_min": 528.0,
-            "ship_out_min": 846.5,
+            "release_min": 650.0,
+            "ship_out_min": 1463.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-115",
             "in_yard_at_start": false,
-            "release_min": 533.5,
-            "ship_out_min": 685.9000244140625,
+            "release_min": 660.0,
+            "ship_out_min": 1307.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-116",
             "in_yard_at_start": false,
-            "release_min": 539.0,
-            "ship_out_min": 720.5999755859375,
+            "release_min": 670.0,
+            "ship_out_min": 1346.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-117",
             "in_yard_at_start": false,
-            "release_min": 544.5,
-            "ship_out_min": 795.0,
+            "release_min": 680.0,
+            "ship_out_min": 1425.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-118",
             "in_yard_at_start": false,
-            "release_min": 550.0,
-            "ship_out_min": 664.5999755859375,
+            "release_min": 690.0,
+            "ship_out_min": 1299.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-119",
             "in_yard_at_start": false,
-            "release_min": 555.5,
-            "ship_out_min": 867.2999877929688,
+            "release_min": 700.0,
+            "ship_out_min": 1506.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-120",
             "in_yard_at_start": false,
-            "release_min": 561.0,
-            "ship_out_min": 707.7000122070313,
+            "release_min": 710.0,
+            "ship_out_min": 1351.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-121",
             "in_yard_at_start": false,
-            "release_min": 566.5,
-            "ship_out_min": 890.2000122070313,
+            "release_min": 720.0,
+            "ship_out_min": 1538.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-122",
             "in_yard_at_start": false,
-            "release_min": 572.0,
-            "ship_out_min": 761.4000244140625,
+            "release_min": 730.0,
+            "ship_out_min": 1414.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-123",
             "in_yard_at_start": false,
-            "release_min": 577.5,
-            "ship_out_min": 891.7000122070313,
+            "release_min": 740.0,
+            "ship_out_min": 1549.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-124",
             "in_yard_at_start": false,
-            "release_min": 583.0,
-            "ship_out_min": 744.7000122070313,
+            "release_min": 750.0,
+            "ship_out_min": 1406.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-125",
             "in_yard_at_start": false,
-            "release_min": 588.5,
-            "ship_out_min": 908.5999755859375,
+            "release_min": 760.0,
+            "ship_out_min": 1575.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-126",
             "in_yard_at_start": false,
-            "release_min": 594.0,
-            "ship_out_min": 890.7999877929688,
+            "release_min": 770.0,
+            "ship_out_min": 1561.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-127",
             "in_yard_at_start": false,
-            "release_min": 599.5,
-            "ship_out_min": 919.0999755859375,
+            "release_min": 780.0,
+            "ship_out_min": 1594.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-128",
             "in_yard_at_start": false,
-            "release_min": 605.0,
-            "ship_out_min": 758.2999877929688,
+            "release_min": 790.0,
+            "ship_out_min": 1438.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-129",
             "in_yard_at_start": false,
-            "release_min": 610.5,
-            "ship_out_min": 894.2999877929688,
+            "release_min": 800.0,
+            "ship_out_min": 1578.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-130",
             "in_yard_at_start": false,
-            "release_min": 616.0,
-            "ship_out_min": 949.5,
+            "release_min": 810.0,
+            "ship_out_min": 1638.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-131",
             "in_yard_at_start": false,
-            "release_min": 621.5,
-            "ship_out_min": 786.5,
+            "release_min": 820.0,
+            "ship_out_min": 1480.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-132",
             "in_yard_at_start": false,
-            "release_min": 627.0,
-            "ship_out_min": 901.7000122070313,
+            "release_min": 830.0,
+            "ship_out_min": 1599.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-133",
             "in_yard_at_start": false,
-            "release_min": 632.5,
-            "ship_out_min": 975.0,
+            "release_min": 840.0,
+            "ship_out_min": 1677.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-134",
             "in_yard_at_start": false,
-            "release_min": 638.0,
-            "ship_out_min": 821.5999755859375,
+            "release_min": 850.0,
+            "ship_out_min": 1528.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-135",
             "in_yard_at_start": false,
-            "release_min": 643.5,
-            "ship_out_min": 788.2999877929688,
+            "release_min": 860.0,
+            "ship_out_min": 1499.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-136",
             "in_yard_at_start": false,
-            "release_min": 649.0,
-            "ship_out_min": 864.2000122070313,
+            "release_min": 870.0,
+            "ship_out_min": 1580.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-137",
             "in_yard_at_start": false,
-            "release_min": 654.5,
-            "ship_out_min": 807.9000244140625,
+            "release_min": 880.0,
+            "ship_out_min": 1528.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-138",
             "in_yard_at_start": false,
-            "release_min": 660.0,
-            "ship_out_min": 879.2000122070313,
+            "release_min": 890.0,
+            "ship_out_min": 1604.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-139",
             "in_yard_at_start": false,
-            "release_min": 665.5,
-            "ship_out_min": 877.7999877929688,
+            "release_min": 900.0,
+            "ship_out_min": 1607.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-140",
             "in_yard_at_start": false,
-            "release_min": 671.0,
-            "ship_out_min": 892.7999877929688,
+            "release_min": 910.0,
+            "ship_out_min": 1626.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-141",
             "in_yard_at_start": false,
-            "release_min": 676.5,
-            "ship_out_min": 936.7000122070313,
+            "release_min": 920.0,
+            "ship_out_min": 1675.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-142",
             "in_yard_at_start": false,
-            "release_min": 682.0,
-            "ship_out_min": 954.4000244140625,
+            "release_min": 930.0,
+            "ship_out_min": 1697.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-143",
             "in_yard_at_start": false,
-            "release_min": 687.5,
-            "ship_out_min": 803.7999877929688,
+            "release_min": 940.0,
+            "ship_out_min": 1551.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-144",
             "in_yard_at_start": false,
-            "release_min": 693.0,
-            "ship_out_min": 943.5,
+            "release_min": 950.0,
+            "ship_out_min": 1695.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-145",
             "in_yard_at_start": false,
-            "release_min": 698.5,
-            "ship_out_min": 837.2999877929688,
+            "release_min": 960.0,
+            "ship_out_min": 1593.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-146",
             "in_yard_at_start": false,
-            "release_min": 704.0,
-            "ship_out_min": 884.2000122070313,
+            "release_min": 970.0,
+            "ship_out_min": 1645.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-147",
             "in_yard_at_start": false,
-            "release_min": 709.5,
-            "ship_out_min": 998.4000244140625,
+            "release_min": 980.0,
+            "ship_out_min": 1763.9000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-148",
             "in_yard_at_start": false,
-            "release_min": 715.0,
-            "ship_out_min": 860.0,
+            "release_min": 990.0,
+            "ship_out_min": 1630.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-149",
             "in_yard_at_start": false,
-            "release_min": 720.5,
-            "ship_out_min": 916.0,
+            "release_min": 1000.0,
+            "ship_out_min": 1690.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-150",
             "in_yard_at_start": false,
-            "release_min": 726.0,
-            "ship_out_min": 947.0,
+            "release_min": 1010.0,
+            "ship_out_min": 1726.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-151",
             "in_yard_at_start": false,
-            "release_min": 731.5,
-            "ship_out_min": 965.2999877929688,
+            "release_min": 1020.0,
+            "ship_out_min": 1748.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-152",
             "in_yard_at_start": false,
-            "release_min": 737.0,
-            "ship_out_min": 944.5999755859375,
+            "release_min": 1030.0,
+            "ship_out_min": 1732.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-153",
             "in_yard_at_start": false,
-            "release_min": 742.5,
-            "ship_out_min": 1032.699951171875,
+            "release_min": 1040.0,
+            "ship_out_min": 1825.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-154",
             "in_yard_at_start": false,
-            "release_min": 748.0,
-            "ship_out_min": 861.0,
+            "release_min": 1050.0,
+            "ship_out_min": 1658.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-155",
             "in_yard_at_start": false,
-            "release_min": 753.5,
-            "ship_out_min": 875.5999755859375,
+            "release_min": 1060.0,
+            "ship_out_min": 1677.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-156",
             "in_yard_at_start": false,
-            "release_min": 759.0,
-            "ship_out_min": 927.4000244140625,
+            "release_min": 1070.0,
+            "ship_out_min": 1733.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-157",
             "in_yard_at_start": false,
-            "release_min": 764.5,
-            "ship_out_min": 941.9000244140625,
+            "release_min": 1080.0,
+            "ship_out_min": 1752.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-158",
             "in_yard_at_start": false,
-            "release_min": 770.0,
-            "ship_out_min": 966.0999755859375,
+            "release_min": 1090.0,
+            "ship_out_min": 1781.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-159",
             "in_yard_at_start": false,
-            "release_min": 775.5,
-            "ship_out_min": 1101.5999755859375,
+            "release_min": 1100.0,
+            "ship_out_min": 1921.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-160",
             "in_yard_at_start": false,
-            "release_min": 781.0,
-            "ship_out_min": 971.7000122070313,
+            "release_min": 1110.0,
+            "ship_out_min": 1795.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-161",
             "in_yard_at_start": false,
-            "release_min": 786.5,
-            "ship_out_min": 946.0,
+            "release_min": 1120.0,
+            "ship_out_min": 1774.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-162",
             "in_yard_at_start": false,
-            "release_min": 792.0,
-            "ship_out_min": 1074.800048828125,
+            "release_min": 1130.0,
+            "ship_out_min": 1907.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-163",
             "in_yard_at_start": false,
-            "release_min": 797.5,
-            "ship_out_min": 1132.9000244140625,
+            "release_min": 1140.0,
+            "ship_out_min": 1970.4000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-164",
             "in_yard_at_start": false,
-            "release_min": 803.0,
-            "ship_out_min": 1002.0,
+            "release_min": 1150.0,
+            "ship_out_min": 1844.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-165",
             "in_yard_at_start": false,
-            "release_min": 808.5,
-            "ship_out_min": 1076.5,
+            "release_min": 1160.0,
+            "ship_out_min": 1923.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-166",
             "in_yard_at_start": false,
-            "release_min": 814.0,
-            "ship_out_min": 1101.0,
+            "release_min": 1170.0,
+            "ship_out_min": 1952.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-167",
             "in_yard_at_start": false,
-            "release_min": 819.5,
-            "ship_out_min": 1161.199951171875,
+            "release_min": 1180.0,
+            "ship_out_min": 2016.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-168",
             "in_yard_at_start": false,
-            "release_min": 825.0,
-            "ship_out_min": 1094.9000244140625,
+            "release_min": 1190.0,
+            "ship_out_min": 1954.9000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-169",
             "in_yard_at_start": false,
-            "release_min": 830.5,
-            "ship_out_min": 1109.199951171875,
+            "release_min": 1200.0,
+            "ship_out_min": 1973.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-170",
             "in_yard_at_start": false,
-            "release_min": 836.0,
-            "ship_out_min": 1118.0999755859375,
+            "release_min": 1210.0,
+            "ship_out_min": 1987.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-171",
             "in_yard_at_start": false,
-            "release_min": 841.5,
-            "ship_out_min": 974.7000122070313,
+            "release_min": 1220.0,
+            "ship_out_min": 1848.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-172",
             "in_yard_at_start": false,
-            "release_min": 847.0,
-            "ship_out_min": 983.2999877929688,
+            "release_min": 1230.0,
+            "ship_out_min": 1861.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-173",
             "in_yard_at_start": false,
-            "release_min": 852.5,
-            "ship_out_min": 1099.800048828125,
+            "release_min": 1240.0,
+            "ship_out_min": 1982.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-174",
             "in_yard_at_start": false,
-            "release_min": 858.0,
-            "ship_out_min": 1053.0999755859375,
+            "release_min": 1250.0,
+            "ship_out_min": 1940.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-175",
             "in_yard_at_start": false,
-            "release_min": 863.5,
-            "ship_out_min": 1095.0999755859375,
+            "release_min": 1260.0,
+            "ship_out_min": 1986.5999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-176",
             "in_yard_at_start": false,
-            "release_min": 869.0,
-            "ship_out_min": 1025.300048828125,
+            "release_min": 1270.0,
+            "ship_out_min": 1921.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-177",
             "in_yard_at_start": false,
-            "release_min": 874.5,
-            "ship_out_min": 1052.5999755859375,
+            "release_min": 1280.0,
+            "ship_out_min": 1953.0999755859375,
             "yard_slot": ""
         },
         {
             "block_id": "B-178",
             "in_yard_at_start": false,
-            "release_min": 880.0,
-            "ship_out_min": 1048.699951171875,
+            "release_min": 1290.0,
+            "ship_out_min": 1953.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-179",
             "in_yard_at_start": false,
-            "release_min": 885.5,
-            "ship_out_min": 1013.5,
+            "release_min": 1300.0,
+            "ship_out_min": 1923.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-180",
             "in_yard_at_start": false,
-            "release_min": 891.0,
-            "ship_out_min": 1135.9000244140625,
+            "release_min": 1310.0,
+            "ship_out_min": 2049.89990234375,
             "yard_slot": ""
         },
         {
             "block_id": "B-181",
             "in_yard_at_start": false,
-            "release_min": 896.5,
-            "ship_out_min": 1009.4000244140625,
+            "release_min": 1320.0,
+            "ship_out_min": 1927.9000244140625,
             "yard_slot": ""
         },
         {
             "block_id": "B-182",
             "in_yard_at_start": false,
-            "release_min": 902.0,
-            "ship_out_min": 1181.5999755859375,
+            "release_min": 1330.0,
+            "ship_out_min": 2104.60009765625,
             "yard_slot": ""
         },
         {
             "block_id": "B-183",
             "in_yard_at_start": false,
-            "release_min": 907.5,
-            "ship_out_min": 1210.300048828125,
+            "release_min": 1340.0,
+            "ship_out_min": 2137.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-184",
             "in_yard_at_start": false,
-            "release_min": 913.0,
-            "ship_out_min": 1080.800048828125,
+            "release_min": 1350.0,
+            "ship_out_min": 2012.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-185",
             "in_yard_at_start": false,
-            "release_min": 918.5,
-            "ship_out_min": 1123.199951171875,
+            "release_min": 1360.0,
+            "ship_out_min": 2059.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-186",
             "in_yard_at_start": false,
-            "release_min": 924.0,
-            "ship_out_min": 1226.4000244140625,
+            "release_min": 1370.0,
+            "ship_out_min": 2167.39990234375,
             "yard_slot": ""
         },
         {
             "block_id": "B-187",
             "in_yard_at_start": false,
-            "release_min": 929.5,
-            "ship_out_min": 1259.0,
+            "release_min": 1380.0,
+            "ship_out_min": 2204.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-188",
             "in_yard_at_start": false,
-            "release_min": 935.0,
-            "ship_out_min": 1269.5,
+            "release_min": 1390.0,
+            "ship_out_min": 2219.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-189",
             "in_yard_at_start": false,
-            "release_min": 940.5,
-            "ship_out_min": 1107.0,
+            "release_min": 1400.0,
+            "ship_out_min": 2061.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-190",
             "in_yard_at_start": false,
-            "release_min": 946.0,
-            "ship_out_min": 1267.4000244140625,
+            "release_min": 1410.0,
+            "ship_out_min": 2226.39990234375,
             "yard_slot": ""
         },
         {
             "block_id": "B-191",
             "in_yard_at_start": false,
-            "release_min": 951.5,
-            "ship_out_min": 1094.300048828125,
+            "release_min": 1420.0,
+            "ship_out_min": 2057.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-192",
             "in_yard_at_start": false,
-            "release_min": 957.0,
-            "ship_out_min": 1259.300048828125,
+            "release_min": 1430.0,
+            "ship_out_min": 2227.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-193",
             "in_yard_at_start": false,
-            "release_min": 962.5,
-            "ship_out_min": 1200.5,
+            "release_min": 1440.0,
+            "ship_out_min": 2173.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-194",
             "in_yard_at_start": false,
-            "release_min": 968.0,
-            "ship_out_min": 1094.5,
+            "release_min": 1450.0,
+            "ship_out_min": 2071.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-195",
             "in_yard_at_start": false,
-            "release_min": 973.5,
-            "ship_out_min": 1140.800048828125,
+            "release_min": 1460.0,
+            "ship_out_min": 2122.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-196",
             "in_yard_at_start": false,
-            "release_min": 979.0,
-            "ship_out_min": 1301.300048828125,
+            "release_min": 1470.0,
+            "ship_out_min": 2287.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-197",
             "in_yard_at_start": false,
-            "release_min": 984.5,
-            "ship_out_min": 1266.4000244140625,
+            "release_min": 1480.0,
+            "ship_out_min": 2256.89990234375,
             "yard_slot": ""
         },
         {
             "block_id": "B-198",
             "in_yard_at_start": false,
-            "release_min": 990.0,
-            "ship_out_min": 1252.199951171875,
+            "release_min": 1490.0,
+            "ship_out_min": 2247.199951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-199",
             "in_yard_at_start": false,
-            "release_min": 995.5,
-            "ship_out_min": 1323.0,
+            "release_min": 1500.0,
+            "ship_out_min": 2322.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-200",
             "in_yard_at_start": false,
-            "release_min": 1001.0,
-            "ship_out_min": 1197.699951171875,
+            "release_min": 1510.0,
+            "ship_out_min": 2201.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-201",
             "in_yard_at_start": false,
-            "release_min": 1006.5,
-            "ship_out_min": 1190.0,
+            "release_min": 1520.0,
+            "ship_out_min": 2198.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-202",
             "in_yard_at_start": false,
-            "release_min": 1012.0,
-            "ship_out_min": 1136.0,
+            "release_min": 1530.0,
+            "ship_out_min": 2149.0,
             "yard_slot": ""
         },
         {
             "block_id": "B-203",
             "in_yard_at_start": false,
-            "release_min": 1017.5,
-            "ship_out_min": 1228.800048828125,
+            "release_min": 1540.0,
+            "ship_out_min": 2246.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-204",
             "in_yard_at_start": false,
-            "release_min": 1023.0,
-            "ship_out_min": 1281.4000244140625,
+            "release_min": 1550.0,
+            "ship_out_min": 2303.39990234375,
             "yard_slot": ""
         },
         {
             "block_id": "B-205",
             "in_yard_at_start": false,
-            "release_min": 1028.5,
-            "ship_out_min": 1221.300048828125,
+            "release_min": 1560.0,
+            "ship_out_min": 2247.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-206",
             "in_yard_at_start": false,
-            "release_min": 1034.0,
-            "ship_out_min": 1236.5,
+            "release_min": 1570.0,
+            "ship_out_min": 2267.5,
             "yard_slot": ""
         },
         {
             "block_id": "B-207",
             "in_yard_at_start": false,
-            "release_min": 1039.5,
-            "ship_out_min": 1344.800048828125,
+            "release_min": 1580.0,
+            "ship_out_min": 2380.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-208",
             "in_yard_at_start": false,
-            "release_min": 1045.0,
-            "ship_out_min": 1245.0999755859375,
+            "release_min": 1590.0,
+            "ship_out_min": 2285.10009765625,
             "yard_slot": ""
         },
         {
             "block_id": "B-209",
             "in_yard_at_start": false,
-            "release_min": 1050.5,
-            "ship_out_min": 1276.9000244140625,
+            "release_min": 1600.0,
+            "ship_out_min": 2321.39990234375,
             "yard_slot": ""
         },
         {
             "block_id": "B-210",
             "in_yard_at_start": false,
-            "release_min": 1056.0,
-            "ship_out_min": 1366.699951171875,
+            "release_min": 1610.0,
+            "ship_out_min": 2415.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-211",
             "in_yard_at_start": false,
-            "release_min": 1061.5,
-            "ship_out_min": 1396.800048828125,
+            "release_min": 1620.0,
+            "ship_out_min": 2450.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-212",
             "in_yard_at_start": false,
-            "release_min": 1067.0,
-            "ship_out_min": 1180.699951171875,
+            "release_min": 1630.0,
+            "ship_out_min": 2238.699951171875,
             "yard_slot": ""
         },
         {
             "block_id": "B-213",
             "in_yard_at_start": false,
-            "release_min": 1072.5,
-            "ship_out_min": 1245.5999755859375,
+            "release_min": 1640.0,
+            "ship_out_min": 2308.10009765625,
             "yard_slot": ""
         },
         {
             "block_id": "B-214",
             "in_yard_at_start": false,
-            "release_min": 1078.0,
-            "ship_out_min": 1264.300048828125,
+            "release_min": 1650.0,
+            "ship_out_min": 2331.300048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-215",
             "in_yard_at_start": false,
-            "release_min": 1083.5,
-            "ship_out_min": 1266.300048828125,
+            "release_min": 1660.0,
+            "ship_out_min": 2337.800048828125,
             "yard_slot": ""
         },
         {
             "block_id": "B-216",
             "in_yard_at_start": false,
-            "release_min": 1089.0,
-            "ship_out_min": 1313.9000244140625,
+            "release_min": 1670.0,
+            "ship_out_min": 2389.89990234375,
             "yard_slot": ""
         },
         {
             "block_id": "B-217",
             "in_yard_at_start": false,
-            "release_min": 1094.5,
-            "ship_out_min": 1419.5,
+            "release_min": 1680.0,
+            "ship_out_min": 2500.0,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-218",
+            "in_yard_at_start": false,
+            "release_min": 1690.0,
+            "ship_out_min": 2457.699951171875,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-219",
+            "in_yard_at_start": false,
+            "release_min": 1700.0,
+            "ship_out_min": 2534.300048828125,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-220",
+            "in_yard_at_start": false,
+            "release_min": 1710.0,
+            "ship_out_min": 2515.60009765625,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-221",
+            "in_yard_at_start": false,
+            "release_min": 1720.0,
+            "ship_out_min": 2517.5,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-222",
+            "in_yard_at_start": false,
+            "release_min": 1730.0,
+            "ship_out_min": 2337.199951171875,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-223",
+            "in_yard_at_start": false,
+            "release_min": 1740.0,
+            "ship_out_min": 2443.39990234375,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-224",
+            "in_yard_at_start": false,
+            "release_min": 1750.0,
+            "ship_out_min": 2547.300048828125,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-225",
+            "in_yard_at_start": false,
+            "release_min": 1760.0,
+            "ship_out_min": 2499.300048828125,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-226",
+            "in_yard_at_start": false,
+            "release_min": 1770.0,
+            "ship_out_min": 2440.89990234375,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-227",
+            "in_yard_at_start": false,
+            "release_min": 1780.0,
+            "ship_out_min": 2518.300048828125,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-228",
+            "in_yard_at_start": false,
+            "release_min": 1790.0,
+            "ship_out_min": 2510.800048828125,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-229",
+            "in_yard_at_start": false,
+            "release_min": 1800.0,
+            "ship_out_min": 2427.699951171875,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-230",
+            "in_yard_at_start": false,
+            "release_min": 1810.0,
+            "ship_out_min": 2559.199951171875,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-231",
+            "in_yard_at_start": false,
+            "release_min": 1820.0,
+            "ship_out_min": 2534.39990234375,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-232",
+            "in_yard_at_start": false,
+            "release_min": 1830.0,
+            "ship_out_min": 2585.89990234375,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-233",
+            "in_yard_at_start": false,
+            "release_min": 1840.0,
+            "ship_out_min": 2521.199951171875,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-234",
+            "in_yard_at_start": false,
+            "release_min": 1850.0,
+            "ship_out_min": 2621.199951171875,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-235",
+            "in_yard_at_start": false,
+            "release_min": 1860.0,
+            "ship_out_min": 2521.39990234375,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-236",
+            "in_yard_at_start": false,
+            "release_min": 1870.0,
+            "ship_out_min": 2698.89990234375,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-237",
+            "in_yard_at_start": false,
+            "release_min": 1880.0,
+            "ship_out_min": 2548.300048828125,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-238",
+            "in_yard_at_start": false,
+            "release_min": 1890.0,
+            "ship_out_min": 2534.39990234375,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-239",
+            "in_yard_at_start": false,
+            "release_min": 1900.0,
+            "ship_out_min": 2715.0,
+            "yard_slot": ""
+        },
+        {
+            "block_id": "B-240",
+            "in_yard_at_start": false,
+            "release_min": 1910.0,
+            "ship_out_min": 2512.199951171875,
             "yard_slot": ""
         }
     ]
